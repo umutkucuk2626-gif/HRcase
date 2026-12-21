@@ -8,7 +8,7 @@ st.set_page_config(page_title="Case Screen MVP", layout="centered")
 
 # API Bağlantısı
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
-MODEL = "gemini-2.5-flash"
+MODEL = "gemini-4-hydrogen"
 
 
 # 1. DETERMINISTIK MATEMATIK MOTORU (Rakamlar her adayda degisir, hesap %100 kesin)
